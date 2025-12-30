@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>MiniProjet - Rapport de tests</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; }
+        table { width: 100%; border-collapse: collapse; margin-top: 1em; }
+        th, td { border: 1px solid #ccc; padding: 0.5em; text-align: left; }
+        th { background-color: #f0f0f0; }
+        .ok { color: green; font-weight: bold; }
+        .ko { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Rapport de tests</h1>
+
+    <p>Généré le <span th:text="${#temporals.format(generatedTime, 'dd MMMM yyyy HH:mm:ss')}">[Date et heure de génération]</span></p>
+    <p>Total: <span th:text="${totalCount}"></span> — OK: <span th:text="${okCount}"></span> — KO: <span th:text="${koCount}"></span></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Test</th>
+                <th>Résultat</th>
+                <th>Détails</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="r : ${results}">
+                <td th:text="${r.name}">[Nom du test]</td>
+                <td>
+                    <span th:classappend="${r.ok} ? 'ok' : 'ko'" th:text="${r.ok} ? 'OK' : 'KO'">[Résultat]</span>
+                </td>
+                <td th:text="${r.details}">[Détails]</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

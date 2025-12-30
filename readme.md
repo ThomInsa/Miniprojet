@@ -158,3 +158,19 @@ int getNbWonOffers(String associationName)
 - **Description :** Compte le nombre total d'offres gagnées (transfert validé) par une association
 - **Entrée :** Le nom de l'association
 - **Sortie :** Le nombre d'offres remportées
+
+## Phase 2
+
+    Sur la base du travail réalisé en phase 1 :
+
+    Implantez les entities
+    Implantez une ou plusieurs facades (une globale ou une par grand rôle)
+    Implantez un ou plusieurs contrôleurs (un par façade), et dans chaque contrôleur faites une unique méthode qui teste toutes les méthodes de la façade associée. Les résultats sont présentés sous forme textuelle dans une page web.
+    A minima devra être testé le fonctionnement nominal (c'est à dire standard)  de chaque méthode de la façade.
+    Vous pourrez également vérifier que les méthodes réagissent bien en cas d'erreur (sont bulletproof)
+
+    Vous pourrez vous appuyer sur le projet maven fourni (comme il n'y a qu'une application, il ne contient pas de modules).
+
+    Vous ferez la remise pour le 8 janvier 18h, sous forme d'un zip contenant votre projet. Vous aurez pris la peine d'en retirer le répertoire "target".
+
+    Les méthodes de la façade devront être commentées.
